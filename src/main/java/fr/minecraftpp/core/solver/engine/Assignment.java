@@ -1,0 +1,23 @@
+package fr.minecraftpp.core.solver.engine;
+
+import java.util.ArrayList;
+import java.util.HashMap;
+
+public class Assignment extends HashMap<String, Integer>
+{
+	public Assignment()
+	{
+		super();
+	}
+
+	@Override
+	public Assignment clone()
+	{
+		return (Assignment) super.clone();
+	}
+
+	public ArrayList<String> getVars()
+	{
+		return new ArrayList<String>(keySet());
+	}
+}

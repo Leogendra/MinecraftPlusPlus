@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "minecraftpp-gametest",
+	"version": "1.0.0",
+	"name": "Minecraft++ game tests",
+	"environment": "*",
+	"entrypoints": {
+		"fabric-gametest": [
+			"fr.minecraftpp.gametest.ModLoadingGameTest",
+			"fr.minecraftpp.gametest.MppInfoCommandGameTest",
+			"fr.minecraftpp.gametest.BlockPlacementGameTest",
+			"fr.minecraftpp.gametest.BlockBehaviourGameTest",
+			"fr.minecraftpp.gametest.ItemComponentsGameTest",
+			"fr.minecraftpp.gametest.FireStarterGameTest",
+			"fr.minecraftpp.gametest.ToolAndArmorGameTest",
+			"fr.minecraftpp.gametest.FuelGameTest",
+			"fr.minecraftpp.gametest.GeneratedPackGameTest",
+			"fr.minecraftpp.gametest.RecipeAndLootGameTest",
+			"fr.minecraftpp.gametest.OreGenerationGameTest",
+			"fr.minecraftpp.gametest.VariantCraftingGameTest",
+			"fr.minecraftpp.gametest.LootVariantGameTest",
+			"fr.minecraftpp.gametest.VillagerTradeGameTest",
+			"fr.minecraftpp.gametest.EnchantingCurrencyGameTest",
+			"fr.minecraftpp.gametest.VariantInteractionsGameTest",
+			"fr.minecraftpp.gametest.WorldSeedGameTest"
+		]
+	},
+	"depends": {
+		"minecraftpp": "*"
+	}
+}

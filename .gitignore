@@ -1,16 +1,26 @@
-*.sh
-*.bat
-
-CHANGELOG
-LICENSE.txt
-
-temp/
-runtime/
-reobf/
-mappingviewer/
+# Logs of runs outside Gradle
 logs/
-lib/
-eclipse/
-docs/
-conf/
+
+# Gradle
+.gradle/
+build/
+out/
+classes/
+
+# Fabric
+run/
+
+# IDE
+.idea/
 bin/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Java
+hs_err_*.log
+replay_*.log
+*.hprof
+*.jfr
